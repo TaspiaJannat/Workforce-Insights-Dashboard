@@ -1,5 +1,4 @@
 # Workforce-Insights-Dashboard
-# Workforce Insights Dashboard
 
 A comprehensive data visualization dashboard designed to analyze employee demographics, salary distribution, education levels, and job satisfaction. This project provides actionable insights into workforce management and organizational trends.
 
